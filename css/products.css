@@ -259,6 +259,18 @@
 }
 
 /* ---------- Product catalog and detail views ---------- */
+
+ .product-media,
+ .gallery-main {
+   background: #fff;
+ }
+
+ .product-media img,
+ .gallery-main img {
+   object-fit: contain !important;
+ }
+  
+  
 .product-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
